@@ -1,0 +1,102 @@
+================================
+  LUDO GAME - ONLINE MULTIPLAYER
+================================
+
+There are 2 ways to play with your friend:
+
+-------------------------------------------
+METHOD 1: SAME WIFI NETWORK (EASIEST)
+-------------------------------------------
+
+If you're on the same WiFi as your friend:
+
+1. Run: start-game.bat
+
+2. Find your IP address:
+   - Press Windows + R
+   - Type: cmd
+   - Press Enter
+   - Type: ipconfig
+   - Find "IPv4 Address" (e.g., 192.168.1.100)
+
+3. Share this URL with your friend:
+   http://YOUR-IP:8080
+   (Example: http://192.168.1.100:8080)
+
+4. Both open the URL and click "Play Online"
+   - First player gets RED pieces
+   - Second player gets BLUE pieces
+
+-------------------------------------------
+METHOD 2: PLAY OVER INTERNET (ANYWHERE)
+-------------------------------------------
+
+To play with someone anywhere in the world:
+
+SETUP (ONE TIME ONLY):
+1. Download ngrok from: https://ngrok.com/download
+2. Extract ngrok.exe to your ludo game folder
+3. That's it!
+
+TO START ONLINE GAME:
+1. Double-click: start-online.bat
+2. Wait for ngrok to show a URL like:
+   
+   Forwarding: https://xxxx-xx-xx-xx.ngrok-free.app -> http://localhost:8080
+   
+3. Copy the https://xxxx.ngrok-free.app URL
+4. Share this URL with your friend
+5. Both of you open the URL and click "Play Online"
+
+NOTE: 
+- The ngrok URL changes each time you restart
+- Free ngrok has a connection limit (good for 1-2 games)
+- First player to join = RED
+- Second player to join = BLUE
+
+-------------------------------------------
+METHOD 3: PLAY WITH BOT (PRACTICE)
+-------------------------------------------
+
+If you want to practice alone:
+
+1. Run: start-game.bat
+2. Open: http://localhost:8080
+3. Click "Play with Bot"
+4. You play as RED vs Bot (YELLOW)
+
+-------------------------------------------
+GAME RULES
+-------------------------------------------
+
+- Roll 6 to move a piece out of home
+- Roll 6 again? You get another turn!
+- Capture opponent's piece? You get another turn!
+- Safe spots marked with stars (★)
+- First to get all 4 pieces to center WINS!
+
+-------------------------------------------
+TROUBLESHOOTING
+-------------------------------------------
+
+Q: My friend can't connect?
+A: Make sure:
+   - Your server is running (start-game.bat)
+   - You shared the correct URL
+   - Your firewall allows port 8080
+   
+Q: ngrok not working?
+A: 
+   - Make sure ngrok.exe is in the ludo folder
+   - Check if you have internet connection
+   - Try downloading ngrok again
+
+Q: Game disconnected?
+A: Just refresh the page and join again
+
+-------------------------------------------
+
+ENJOY THE GAME! 🎲🎮
+
+
+

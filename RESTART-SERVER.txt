@@ -1,0 +1,46 @@
+=======================================
+  IMPORTANT: RESTART SERVER REQUIRED
+=======================================
+
+I've updated the game to use proper diagonal opposites:
+
+✅ RED vs YELLOW (diagonal opposites)
+✅ GREEN vs BLUE (diagonal opposites)
+
+HOW TO RESTART THE SERVER:
+==========================
+
+1. Go to your terminal/PowerShell window
+2. Press Ctrl + C to stop the current server
+3. Type: .\start-game.bat
+4. Press Enter
+
+OR
+
+Simply close the terminal and double-click start-game.bat again
+
+THEN:
+=====
+
+1. Refresh your browser (Ctrl + F5 or Cmd + Shift + R)
+2. Open: http://localhost:8080
+3. Test the game!
+
+WHAT'S CHANGED:
+===============
+
+ONLINE MODE (2 Players):
+- Player 1 = RED (top-left)
+- Player 2 = YELLOW (bottom-right) ← DIAGONAL OPPOSITE!
+
+BOT MODE (2 Players):
+- You = RED (top-left)
+- Bot = YELLOW (bottom-right) ← DIAGONAL OPPOSITE!
+
+This is the traditional Ludo layout where:
+- Red faces Yellow (diagonal)
+- Green faces Blue (diagonal)
+
+=======================================
+
+

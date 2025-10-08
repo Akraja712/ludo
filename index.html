@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo Game - Online Multiplayer</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ludo Game</h1>
+            <div class="game-info">
+                <div class="connection-status">
+                    <span class="status-dot" id="statusDot"></span>
+                    <span id="connectionStatus">Connecting...</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-container">
+            <!-- Connection Panel -->
+            <div class="panel" id="connectionPanel">
+                <h2>🎲 Ludo Game</h2>
+                <p style="color: #666; margin-bottom: 25px; font-size: 1.1rem;">Choose your game mode</p>
+                <div class="input-group">
+                    <input type="text" id="playerName" placeholder="Enter your name (optional for bot mode)" maxlength="20">
+                    <div class="button-group">
+                        <button id="joinBtn" class="btn btn-primary">🌐 Play Online</button>
+                        <button id="playBotBtn" class="btn btn-secondary">🤖 Play with Bot</button>
+                    </div>
+                </div>
+                <div id="waitingMessage" class="waiting-message" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Waiting for opponent...</p>
+                </div>
+            </div>
+
+            <!-- Game Board -->
+            <div class="game-board-container" id="gameBoardContainer" style="display: none;">
+                <div class="game-header">
+                    <div class="player-info" id="player1Info">
+                        <div class="player-avatar red"></div>
+                        <div class="player-details">
+                            <h3 id="player1Name">Player 1</h3>
+                            <div class="player-pieces-count" id="player1Count">Pieces: 4</div>
+                        </div>
+                    </div>
+                    
+                    <div class="dice-container">
+                        <div id="currentTurn" class="turn-indicator">Your Turn</div>
+                        <div class="dice-wrapper">
+                            <div class="dice" id="dice">
+                                <div class="dice-face face-1"></div>
+                                <div class="dice-face face-2"></div>
+                                <div class="dice-face face-3"></div>
+                                <div class="dice-face face-4"></div>
+                                <div class="dice-face face-5"></div>
+                                <div class="dice-face face-6"></div>
+                            </div>
+                        </div>
+                        <button id="rollBtn" class="btn btn-roll" disabled>Roll Dice</button>
+                    </div>
+
+                    <div class="player-info" id="player2Info">
+                        <div class="player-avatar yellow"></div>
+                        <div class="player-details">
+                            <h3 id="player2Name">Player 2</h3>
+                            <div class="player-pieces-count" id="player2Count">Pieces: 4</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="board">
+                    <canvas id="gameCanvas" width="600" height="600"></canvas>
+                </div>
+
+                <div class="game-footer">
+                    <div class="message-box" id="messageBox">Welcome to Ludo!</div>
+                </div>
+            </div>
+
+            <!-- Winner Panel -->
+            <div class="panel winner-panel" id="winnerPanel" style="display: none;">
+                <div class="trophy">🏆</div>
+                <h2 id="winnerMessage">Player Wins!</h2>
+                <button id="playAgainBtn" class="btn btn-primary">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js?v=202410077"></script>
+</body>
+</html>
+
